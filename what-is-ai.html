@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What is AI? | AI WORLD</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="logo">AI WORLD</a>
+    <button class="menu-btn" onclick="toggleMenu()" aria-label="Open menu">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li class="dropdown">
+        <span class="drop-btn" tabindex="0">Basics &amp; History ▾</span>
+        <ul class="dropdown-menu">
+          <li><a href="what-is-ai.html" class="active">What is AI?</a></li>
+          <li><a href="machine-learning.html">Machine Learning</a></li>
+          <li><a href="generative-ai.html">Generative AI</a></li>
+          <li><a href="ai-agents.html">AI Agents</a></li>
+          <li><a href="ai-timeline.html">AI Timeline</a></li>
+          <li><a href="ai-glossary.html">AI Glossary</a></li>
+        </ul>
+      </li>
+      <li class="dropdown">
+        <span class="drop-btn" tabindex="0">For Everyone ▾</span>
+        <ul class="dropdown-menu">
+          <li><a href="for-students.html">For Students</a></li>
+          <li><a href="for-teachers.html">For Teachers</a></li>
+          <li><a href="for-developers.html">For Developers</a></li>
+          <li><a href="for-everyday-users.html">For Everyday Users</a></li>
+          <li><a href="for-freelancers.html">For Freelancers</a></li>
+          <li><a href="ai-careers.html">AI Careers</a></li>
+        </ul>
+      </li>
+      <li class="dropdown">
+        <span class="drop-btn" tabindex="0">AI Tools ▾</span>
+        <ul class="dropdown-menu">
+          <li><a href="tools-directory.html">Tools Directory</a></li>
+          <li><a href="ai-chatbots.html">AI Chatbots</a></li>
+          <li><a href="coding-tools.html">Coding Tools</a></li>
+          <li><a href="study-tools.html">Study Tools</a></li>
+          <li><a href="design-tools.html">Design Tools</a></li>
+          <li><a href="hidden-gems.html">Hidden Gems</a></li>
+        </ul>
+      </li>
+      <li class="dropdown">
+        <span class="drop-btn" tabindex="0">Interactive &amp; Safety ▾</span>
+        <ul class="dropdown-menu">
+          <li><a href="prompt-generator.html">Prompt Generator</a></li>
+          <li><a href="tools-launchpad.html">Tools Launchpad</a></li>
+          <li><a href="safety-checker.html">Safe to Share? Checker</a></li>
+          <li><a href="ai-quiz.html">AI Quiz</a></li>
+          <li><a href="ai-safety.html">AI Safety Guide</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+
+  <section class="hero page-hero">
+    <h1>What is Artificial Intelligence (AI)?</h1>
+    <p>A plain-language guide to how computers learn, recognize patterns, and help people solve everyday tasks.</p>
+  </section>
+
+  <section>
+    <h2 class="section-title">Understanding AI in Simple Words</h2>
+    <p class="section-sub">AI is technology that enables computers and software to perform tasks that normally require human intelligence.</p>
+
+    <div class="grid">
+      <div class="card">
+        <div class="icon">💡</div>
+        <h3>The Core Idea</h3>
+        <p>Traditional software follows strict rules written by a programmer. AI learns patterns from thousands of examples so it can make predictions and answer new questions.</p>
+      </div>
+      <div class="card">
+        <div class="icon">👁️</div>
+        <h3>Seeing &amp; Hearing</h3>
+        <p>AI can recognize faces in photos, read handwritten text, translate spoken languages in real time, and understand voice commands on your phone.</p>
+      </div>
+      <div class="card">
+        <div class="icon">📱</div>
+        <h3>AI You Already Use</h3>
+        <p>Google Maps traffic routes, YouTube video recommendations, spam email filters, and smartphone cameras all use AI behind the scenes every day.</p>
+      </div>
+    </div>
+  </section>
+  <!-- ================= INTERACTIVE NESTED AI CIRCLES ================= -->
+  <section id="how-ai-works">
+    <h2 class="section-title">What is AI and How Does It Work?</h2>
+    <p class="section-sub">These four terms fit inside each other like rings. Click any ring or card to see how each layer works.</p>
+
+    <div class="ai-layers-wrap">
+
+      <!-- Left Side: 4 Nested Glowing Rings -->
+      <div class="ring ring-1 active-ring" id="ring1" onclick="showAiLayer(1)">
+        <span class="ring-label">Artificial Intelligence</span>
+
+        <div class="ring ring-2" id="ring2" onclick="event.stopPropagation(); showAiLayer(2)">
+          <span class="ring-label">Machine Learning</span>
+
+          <div class="ring ring-3" id="ring3" onclick="event.stopPropagation(); showAiLayer(3)">
+            <span class="ring-label">Deep Learning</span>
+
+            <div class="ring ring-4" id="ring4" onclick="event.stopPropagation(); showAiLayer(4)">
+              <span class="ring-label">Neural Nets</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Side: 4 Interactive Clickable Cards -->
+      <div class="layer-cards">
+
+        <!-- Card 1 -->
+        <div class="card layer-card active-card" id="lcard1" onclick="showAiLayer(1)">
+          <div class="layer-head">
+            <h3>Artificial Intelligence</h3>
+            <span class="toggle-sign" id="sign1">×</span>
+          </div>
+          <p>The big idea: machines doing tasks that need human-like thinking.</p>
+          <div class="layer-details" id="ldetail1" style="display: block;">
+            <p class="gold-note"><strong>Analogy:</strong> The whole toolbox, like "vehicles".</p>
+            <p class="gold-note"><strong>Example:</strong> Chess programs, voice assistants, spam filters.</p>
+            <p>AI includes any technique that lets a computer perceive, reason, learn, or decide.</p>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card layer-card" id="lcard2" onclick="showAiLayer(2)">
+          <div class="layer-head">
+            <h3>Machine Learning</h3>
+            <span class="toggle-sign" id="sign2">+</span>
+          </div>
+          <p>AI that learns patterns from data instead of following fixed rules.</p>
+          <div class="layer-details" id="ldetail2" style="display: none;">
+            <p class="gold-note"><strong>Analogy:</strong> A specific vehicle type, like a "car".</p>
+            <p class="gold-note"><strong>Example:</strong> YouTube video suggestions and house price predictors.</p>
+            <p>You feed thousands of examples to the system, and it learns to make predictions on new data.</p>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card layer-card" id="lcard3" onclick="showAiLayer(3)">
+          <div class="layer-head">
+            <h3>Deep Learning</h3>
+            <span class="toggle-sign" id="sign3">+</span>
+          </div>
+          <p>A powerful type of Machine Learning using multi-layered networks.</p>
+          <div class="layer-details" id="ldetail3" style="display: none;">
+            <p class="gold-note"><strong>Analogy:</strong> A high-speed electric sports car.</p>
+            <p class="gold-note"><strong>Example:</strong> Face unlock on phones and real-time voice translation.</p>
+            <p>Deep Learning handles massive amounts of images, audio, and text automatically.</p>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="card layer-card" id="lcard4" onclick="showAiLayer(4)">
+          <div class="layer-head">
+            <h3>Neural Networks</h3>
+            <span class="toggle-sign" id="sign4">+</span>
+          </div>
+          <p>The brain-inspired building blocks inside Deep Learning.</p>
+          <div class="layer-details" id="ldetail4" style="display: none;">
+            <p class="gold-note"><strong>Analogy:</strong> The engine inside the car.</p>
+            <p class="gold-note"><strong>Example:</strong> Handwriting recognition and modern chatbots like Claude.</p>
+            <p>Connected layers of digital nodes pass signals forward to recognize complex patterns.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title">Narrow AI vs. General AI</h2>
+    <p class="section-sub">Knowing the difference helps you separate real technology from science fiction.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Narrow AI (Today's AI)</h3>
+        <p>Built for specific tasks like writing text, translating languages, playing chess, or suggesting movies. Every AI tool available today is Narrow AI.</p>
+      </div>
+      <div class="card">
+        <h3>Artificial General Intelligence (AGI)</h3>
+        <p>A theoretical future AI that could reason, learn, and solve any problem across every subject just like a human mind. It does not exist yet.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">AI WORLD</a>
+        <p>One place to learn AI, find free tools, and use them safely.</p>
+      </div>
+      <div>
+        <h4>Basics &amp; History</h4>
+        <ul>
+          <li><a href="what-is-ai.html">What is AI?</a></li>
+          <li><a href="machine-learning.html">Machine Learning</a></li>
+          <li><a href="generative-ai.html">Generative AI</a></li>
+          <li><a href="ai-agents.html">AI Agents</a></li>
+          <li><a href="ai-timeline.html">AI Timeline</a></li>
+          <li><a href="ai-glossary.html">AI Glossary</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>For Everyone</h4>
+        <ul>
+          <li><a href="for-students.html">For Students</a></li>
+          <li><a href="for-teachers.html">For Teachers</a></li>
+          <li><a href="for-developers.html">For Developers</a></li>
+          <li><a href="for-everyday-users.html">For Everyday Users</a></li>
+          <li><a href="for-freelancers.html">For Freelancers</a></li>
+          <li><a href="ai-careers.html">AI Careers</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>AI Tools</h4>
+        <ul>
+          <li><a href="tools-directory.html">Tools Directory</a></li>
+          <li><a href="ai-chatbots.html">AI Chatbots</a></li>
+          <li><a href="coding-tools.html">Coding Tools</a></li>
+          <li><a href="study-tools.html">Study Tools</a></li>
+          <li><a href="design-tools.html">Design Tools</a></li>
+          <li><a href="hidden-gems.html">Hidden Gems</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Interactive &amp; Safety</h4>
+        <ul>
+          <li><a href="prompt-generator.html">Prompt Generator</a></li>
+          <li><a href="tools-launchpad.html">Tools Launchpad</a></li>
+          <li><a href="safety-checker.html">Safe to Share? Checker</a></li>
+          <li><a href="ai-quiz.html">AI Quiz</a></li>
+          <li><a href="ai-safety.html">AI Safety Guide</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright"><span>AI WORLD</span> &copy; 2026. Created by Maham — Built with HTML, CSS and JavaScript.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

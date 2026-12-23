@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AI WORLD: learn what AI is, who can use it, and which free AI tools to try first.">
+  <title>AI WORLD | Explore the Complete World of AI</title>
+
+  <!-- Link to the shared stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- =====================================================
+       SHARED HEADER (copy this block into every page)
+       Change class="active" to the link of the current page.
+       ===================================================== -->
+  <nav>
+    <a href="index.html" class="logo">AI WORLD</a>
+
+    <!-- Hamburger button: only visible on phones -->
+    <button class="menu-btn" onclick="toggleMenu()" aria-label="Open menu">&#9776;</button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Home</a></li>
+
+      <!-- Dropdown 1 -->
+      <li class="dropdown">
+        <span class="drop-btn" tabindex="0">Basics &amp; History &#9662;</span>
+        <ul class="dropdown-menu">
+          <li><a href="what-is-ai.html">What is AI?</a></li>
+          <li><a href="machine-learning.html">Machine Learning</a></li>
+          <li><a href="generative-ai.html">Generative AI</a></li>
+          <li><a href="ai-agents.html">AI Agents</a></li>
+          <li><a href="ai-timeline.html">AI Timeline</a></li>
+          <li><a href="ai-glossary.html">AI Glossary</a></li>
+        </ul>
+      </li>
+
+      <!-- Dropdown 2 -->
+      <li class="dropdown">
+        <span class="drop-btn" tabindex="0">For Everyone &#9662;</span>
+        <ul class="dropdown-menu">
+          <li><a href="for-students.html">For Students</a></li>
+          <li><a href="for-teachers.html">For Teachers</a></li>
+          <li><a href="for-developers.html">For Developers</a></li>
+          <li><a href="for-everyday-users.html">For Everyday Users</a></li>
+          <li><a href="for-freelancers.html">For Freelancers</a></li>
+          <li><a href="ai-careers.html">AI Careers</a></li>
+        </ul>
+      </li>
+
+      <!-- Dropdown 3 -->
+      <li class="dropdown">
+        <span class="drop-btn" tabindex="0">AI Tools &#9662;</span>
+        <ul class="dropdown-menu">
+          <li><a href="tools-directory.html">Tools Directory</a></li>
+          <li><a href="ai-chatbots.html">AI Chatbots</a></li>
+          <li><a href="coding-tools.html">Coding Tools</a></li>
+          <li><a href="study-tools.html">Study Tools</a></li>
+          <li><a href="design-tools.html">Design Tools</a></li>
+          <li><a href="hidden-gems.html">Hidden Gems</a></li>
+        </ul>
+      </li>
+
+      <!-- Dropdown 4 -->
+      <li class="dropdown">
+        <span class="drop-btn" tabindex="0">Interactive &amp; Safety &#9662;</span>
+        <ul class="dropdown-menu">
+          <li><a href="prompt-generator.html">Prompt Generator</a></li>
+          <li><a href="tools-launchpad.html">Tools Launchpad</a></li>
+          <li><a href="safety-checker.html">Safe to Share? Checker</a></li>
+          <li><a href="ai-quiz.html">AI Quiz</a></li>
+          <li><a href="ai-safety.html">AI Safety Guide</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+
+
+  <!-- ================= HERO SECTION ================= -->
+  <section class="hero">
+    <h1>Explore the Complete World of AI</h1>
+    <p>Learn what AI is, how it started, who can use it, and which free tools to try first. Everything is explained in plain language, with no jargon.</p>
+        <div class="typing-line">&gt; <span id="typingText">Coding Assistant</span></div>
+
+    <div class="hero-buttons">
+      <a href="what-is-ai.html" class="btn btn-fill">Start Learning</a>
+      <a href="tools-directory.html" class="btn btn-outline">Browse AI Tools</a>
+    </div>
+  </section>
+
+
+  <!-- ================= QUICK OVERVIEW CARDS =================
+       One card for each dropdown group. Edit the links freely. -->
+  <section id="overview">
+    <h2 class="section-title">Find Your Way Around</h2>
+    <p class="section-sub">AI WORLD has 25 pages in 4 groups. Pick the group that matches what you want to do.</p>
+
+    <div class="grid">
+
+      <!-- Card 1 -->
+      <div class="card">
+        <div class="icon">🧠</div>
+        <h3>Basics &amp; History</h3>
+        <p>Start here if AI is new to you. Learn the key ideas and how AI grew from 1950 to today.</p>
+        <ul>
+          <li><a href="what-is-ai.html">What is AI?</a></li>
+          <li><a href="generative-ai.html">Generative AI</a></li>
+          <li><a href="ai-timeline.html">AI Timeline</a></li>
+        </ul>
+        <a href="what-is-ai.html" class="more">Explore the basics</a>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="card">
+        <div class="icon">🌍</div>
+        <h3>For Everyone</h3>
+        <p>Practical guides for students, teachers, developers, freelancers, and everyday users.</p>
+        <ul>
+          <li><a href="for-students.html">For Students</a></li>
+          <li><a href="for-freelancers.html">For Freelancers</a></li>
+          <li><a href="ai-careers.html">AI Careers</a></li>
+        </ul>
+        <a href="for-students.html" class="more">Find your guide</a>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="card">
+        <div class="icon">🛠️</div>
+        <h3>AI Tools</h3>
+        <p>A free tools directory sorted by use: chatbots, coding, study, design, and lesser-known gems.</p>
+        <ul>
+          <li><a href="tools-directory.html">Tools Directory</a></li>
+          <li><a href="coding-tools.html">Coding Tools</a></li>
+          <li><a href="hidden-gems.html">Hidden Gems</a></li>
+        </ul>
+        <a href="tools-directory.html" class="more">Browse the tools</a>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="card">
+        <div class="icon">🛡️</div>
+        <h3>Interactive &amp; Safety</h3>
+        <p>Build a prompt, test what you know, and check what is safe to share with an AI.</p>
+        <ul>
+          <li><a href="prompt-generator.html">Prompt Generator</a></li>
+          <li><a href="safety-checker.html">Safe to Share? Checker</a></li>
+          <li><a href="ai-quiz.html">AI Quiz</a></li>
+        </ul>
+        <a href="prompt-generator.html" class="more">Try the tools</a>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ================= WHY AI WORLD ================= -->
+  <section id="why">
+    <h2 class="section-title">Why AI WORLD?</h2>
+    <p class="section-sub">One place to understand AI and start using it, without needing a technical background.</p>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Plain language</h3>
+        <p>Every idea is explained in short sentences with real examples, so you can read it in minutes.</p>
+      </div>
+      <div class="card">
+        <h3>Free to start</h3>
+        <p>The tools we list have free plans, so you can try them before spending anything.</p>
+      </div>
+      <div class="card">
+        <h3>Safety first</h3>
+        <p>Learn what never to type into an AI chat, such as passwords, bank details, and ID numbers.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================= NEWSLETTER BOX =================
+       Uses subscribe() from script.js -->
+  <section id="newsletter">
+    <div class="box">
+      <h3>Get new AI tools in your inbox</h3>
+      <p>Type your email to hear about new pages and tools.</p>
+
+      <label for="newsEmail">Email address</label>
+      <input type="text" id="newsEmail" placeholder="you@example.com">
+
+      <button class="btn btn-fill" onclick="subscribe()">Subscribe</button>
+
+      <!-- The message from subscribe() appears here -->
+      <div class="result" id="newsNote">Your message will appear here.</div>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       SHARED FOOTER (copy this block into every page)
+       Links to all 25 pages.
+       ===================================================== -->
+  <footer>
+    <div class="footer-grid">
+
+      <div class="footer-brand">
+        <a href="index.html" class="logo">AI WORLD</a>
+        <p>One place to learn AI, find free tools, and use them safely.</p>
+      </div>
+
+      <div>
+        <h4>Basics &amp; History</h4>
+        <ul>
+          <li><a href="what-is-ai.html">What is AI?</a></li>
+          <li><a href="machine-learning.html">Machine Learning</a></li>
+          <li><a href="generative-ai.html">Generative AI</a></li>
+          <li><a href="ai-agents.html">AI Agents</a></li>
+          <li><a href="ai-timeline.html">AI Timeline</a></li>
+          <li><a href="ai-glossary.html">AI Glossary</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>For Everyone</h4>
+        <ul>
+          <li><a href="for-students.html">For Students</a></li>
+          <li><a href="for-teachers.html">For Teachers</a></li>
+          <li><a href="for-developers.html">For Developers</a></li>
+          <li><a href="for-everyday-users.html">For Everyday Users</a></li>
+          <li><a href="for-freelancers.html">For Freelancers</a></li>
+          <li><a href="ai-careers.html">AI Careers</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>AI Tools</h4>
+        <ul>
+          <li><a href="tools-directory.html">Tools Directory</a></li>
+          <li><a href="ai-chatbots.html">AI Chatbots</a></li>
+          <li><a href="coding-tools.html">Coding Tools</a></li>
+          <li><a href="study-tools.html">Study Tools</a></li>
+          <li><a href="design-tools.html">Design Tools</a></li>
+          <li><a href="hidden-gems.html">Hidden Gems</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Interactive &amp; Safety</h4>
+        <ul>
+          <li><a href="prompt-generator.html">Prompt Generator</a></li>
+          <li><a href="tools-launchpad.html">Tools Launchpad</a></li>
+          <li><a href="safety-checker.html">Safe to Share? Checker</a></li>
+          <li><a href="ai-quiz.html">AI Quiz</a></li>
+          <li><a href="ai-safety.html">AI Safety Guide</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <p class="copyright"><span>AI WORLD</span> &copy; 2026. Built with HTML, CSS and JavaScript.</p>
+  </footer>
+
+  <!-- Link to the shared JavaScript (keep at the bottom of the page) -->
+  <script src="script.js"></script>
+
+</body>
+</html>
